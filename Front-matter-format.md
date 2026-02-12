@@ -1,0 +1,1 @@
+This information has moved to [Front matter requirements](https://uwc2-apidoc.github.io/to-do-service-sp26/contributors-guide/documentation-requirements/#front-matter-requirements).
