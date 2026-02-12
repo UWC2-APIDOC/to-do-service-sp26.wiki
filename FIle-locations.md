@@ -1,0 +1,1 @@
+This information has moved to [Where to save files](https://uwc2-apidoc.github.io/to-do-service-sp26/contributors-guide/writers-guide/#where-to-save-files) and [File location requirements](https://uwc2-apidoc.github.io/to-do-service-sp26/contributors-guide/documentation-requirements/#file-location-requirements).
