@@ -1,0 +1,1 @@
+This information has moved to [API documentation testing requirements](https://uwc2-apidoc.github.io/to-do-service-auto/contributors-guide/documentation-requirements/#api-documentation-testing-requirements).
